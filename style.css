@@ -53,6 +53,7 @@ a:hover { color: var(--rust); }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(14rem, 29%); align-items: center; gap: clamp(2.5rem, 7vw, 6.5rem); padding-block: clamp(3.2rem, 6vw, 5.25rem) clamp(3.5rem, 6vw, 5.25rem); }
 .field { color: var(--rust); margin-bottom: 1.15rem; }
 .hero h1 { font-size: clamp(4.4rem, 10.1vw, 9.5rem); font-weight: 850; letter-spacing: -.08em; line-height: .83; margin-left: -.055em; }
+html[lang="zh-CN"] .hero h1 { letter-spacing: .015em; line-height: 1.04; margin-left: 0; }
 .signature, .section-head h2::after, .footer h2::after {
   display: block;
   width: min(13.5rem, 100%);
