@@ -6,7 +6,6 @@
   --rust: #a63d22;
   --warm: #e8bc83;
   --rule: #cec9ba;
-  --hero-grid: rgba(31, 45, 50, .064);
   --width: 71rem;
   --page-gutter: clamp(1.25rem, 5vw, 4.5rem);
   --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -35,9 +34,13 @@ a:hover { color: var(--rust); }
 nav { display: flex; flex-wrap: wrap; gap: .5rem clamp(.8rem, 2.4vw, 2rem); }
 
 .hero-shell {
-  background-image: linear-gradient(to right, var(--hero-grid) 1px, transparent 1px);
-  background-size: calc(min(var(--width), 100% - var(--page-gutter) * 2) / 10) 100%;
-  background-position: center top;
+  background-image:
+    linear-gradient(90deg, var(--paper) 0% 26%, rgba(245, 242, 233, .94) 41%, rgba(245, 242, 233, .55) 68%, rgba(245, 242, 233, .41) 100%),
+    linear-gradient(0deg, var(--paper) 0%, rgba(245, 242, 233, .88) 7%, transparent 58%),
+    url("assets/blurred-study.jpg");
+  background-position: center, center, center 43%;
+  background-size: 100% 100%, 100% 100%, cover;
+  background-repeat: no-repeat;
   border-bottom: 1px solid var(--rule);
 }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(14rem, 29%); align-items: center; gap: clamp(2.5rem, 7vw, 6.5rem); padding-block: clamp(3.2rem, 6vw, 5.25rem) clamp(3.5rem, 6vw, 5.25rem); }
@@ -118,7 +121,13 @@ nav { display: flex; flex-wrap: wrap; gap: .5rem clamp(.8rem, 2.4vw, 2rem); }
   .header-inner { flex-direction: column; align-items: flex-start; justify-content: center; padding-block: .65rem; }
   nav { gap: .35rem .85rem; }
   nav.mono { font-size: .8125rem; }
-  .hero-shell { background-size: calc(100% / 6) 100%; }
+  .hero-shell {
+    background-image:
+      linear-gradient(90deg, rgba(245, 242, 233, .96) 0%, rgba(245, 242, 233, .83) 53%, rgba(245, 242, 233, .62) 100%),
+      linear-gradient(0deg, var(--paper) 0% 23%, transparent 75%),
+      url("assets/blurred-study.jpg");
+    background-position: center, center, 65% top;
+  }
   .hero { grid-template-columns: 1fr; gap: 2rem; padding-top: 2.45rem; }
   .hero h1 { font-size: clamp(3.8rem, 14vw, 6.25rem); }
   .profile { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); align-items: end; gap: 1rem; max-width: 30rem; margin: 0; }
