@@ -43,7 +43,13 @@ nav { display: flex; flex-wrap: wrap; gap: .5rem clamp(.8rem, 2.4vw, 2rem); }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(14rem, 29%); align-items: center; gap: clamp(2.5rem, 7vw, 6.5rem); padding-block: clamp(3.2rem, 6vw, 5.25rem) clamp(3.5rem, 6vw, 5.25rem); }
 .field { color: var(--rust); margin-bottom: 1.15rem; }
 .hero h1 { font-size: clamp(4.4rem, 10.1vw, 9.5rem); font-weight: 850; letter-spacing: -.08em; line-height: .83; margin-left: -.055em; }
-.signature { display: flex; width: min(13.5rem, 95%); height: .48rem; margin-block: 1.7rem 1.05rem; background: linear-gradient(to right, var(--ink) 57%, var(--rust) 57% 77%, var(--warm) 77%); }
+.signature, .section-head h2::after, .footer h2::after {
+  display: block;
+  width: min(13.5rem, 100%);
+  height: .48rem;
+  background: linear-gradient(to right, var(--signature-ink, var(--ink)) 57%, var(--rust) 57% 77%, var(--warm) 77%);
+}
+.signature { margin-block: 1.7rem 1.05rem; }
 .position { font-size: clamp(1.18rem, 2.15vw, 1.5rem); line-height: 1.24; letter-spacing: -.032em; font-weight: 700; }
 .position a { text-decoration: none; }
 .position a:hover { text-decoration: underline; }
@@ -63,7 +69,8 @@ nav { display: flex; flex-wrap: wrap; gap: .5rem clamp(.8rem, 2.4vw, 2rem); }
 
 .section { position: relative; padding-block: clamp(2.5rem, 5vw, 4rem); border-bottom: 1px solid var(--rule); }
 .section-head { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .8rem 1.5rem; margin-bottom: 1.35rem; }
-.section-head h2, .footer h2 { font-size: clamp(2.5rem, 5vw, 4.4rem); line-height: 1; letter-spacing: -.068em; text-transform: uppercase; }
+.section-head h2, .footer h2 { min-inline-size: min(13.5rem, 100%); font-size: clamp(2.5rem, 5vw, 4.4rem); line-height: 1; letter-spacing: -.068em; text-transform: uppercase; }
+.section-head h2::after, .footer h2::after { content: ""; margin-top: .85rem; }
 .subhead { color: var(--rust); }
 .news-entry { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; border-top: 1px solid var(--rule); padding-top: 1rem; }
 .news-entry p { text-wrap: pretty; }
@@ -91,7 +98,7 @@ nav { display: flex; flex-wrap: wrap; gap: .5rem clamp(.8rem, 2.4vw, 2rem); }
 .honors-list li + li { margin-top: .18rem; }
 .elsewhere { border-bottom: 0; }
 .elsewhere > p { color: var(--secondary); text-wrap: pretty; }
-.footer { background: var(--ink); color: var(--paper); }
+.footer { --signature-ink: #8198a8; background: var(--ink); color: var(--paper); }
 .footer-inner { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 1.35rem; padding-block: clamp(2.1rem, 5vw, 3.6rem); }
 .footer h2 { font-size: clamp(2.2rem, 4.5vw, 3.55rem); margin-bottom: .75rem; }
 .footer .email { font-size: clamp(1.08rem, 3vw, 1.45rem); overflow-wrap: anywhere; }
