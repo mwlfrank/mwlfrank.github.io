@@ -86,6 +86,7 @@ html[lang="zh-CN"] .section-head h2:not([lang="en"]), html[lang="zh-CN"] .footer
 .subhead { color: var(--rust); }
 .news-entry { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; border-top: 1px solid var(--rule); padding-top: 1rem; }
 .news-entry p { text-wrap: pretty; }
+.news-entry + .news-entry { margin-top: 1rem; }
 .news-venue { white-space: nowrap; }
 .research-group + .research-group { margin-top: 1.8rem; }
 .paper-list { display: grid; gap: .75rem; }
